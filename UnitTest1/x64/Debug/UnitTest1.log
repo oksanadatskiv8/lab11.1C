@@ -1,0 +1,9 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+C:\Student\lab11.1_C\lab11.1_C\functions.c(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+  (compiling source file '/UnitTest1.cpp')
+      C:\Student\lab11.1_C\lab11.1_C\functions.c(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+     Creating library C:\Student\lab11.1_C\x64\Debug\UnitTest1.lib and object C:\Student\lab11.1_C\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Student\lab11.1_C\x64\Debug\UnitTest1.dll
